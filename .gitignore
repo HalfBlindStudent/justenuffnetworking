@@ -1,0 +1,74 @@
+# =========================
+# OS / File Explorer junk
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Windows "Mark of the Web" metadata sidecar files
+*:Zone.Identifier
+
+# =========================
+# Editor / IDE settings
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# Logs
+# =========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Node / frontend build output
+# (safe to include now in case you add npm later)
+# =========================
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+vite.svg
+*.tsbuildinfo
+
+# =========================
+# Python (only if you ever add scripts)
+# =========================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# =========================
+# Archives / packaged files
+# =========================
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# =========================
+# Local tooling / temp files
+# =========================
+tmp/
+temp/
+*.tmp
