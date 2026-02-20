@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="app.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Computer Networking Crash Course</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <h1>Computer Networking Crash Course</h1>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="courseSidebar"
+        aria-label="Toggle course navigation"
+      >Menu</button>
+    </div>
+  </header>
+
+  <div class="page-shell">
+<aside id="courseSidebar" class="course-sidebar" aria-label="Course navigation">
+  <h2>Networking Crash Course</h2>
+  <p class="sidebar-subtitle">Course Outline</p>
+
+  <!-- Phase 1 -->
+  <details class="nav-group" open>
+    <summary>Phase 1: Introduction to Networking</summary>
+
+    <details class="nav-subgroup" open>
+      <summary>1.1 Hardware Terminology</summary>
+      <ul class="nav-list nested">
+        <li><a href="#cable">Cable</a></li>
+        <li><a href="#connectors">Connectors</a></li>
+        <li><a href="#rack">Rack</a></li>
+        <li><a href="#switch">Switch</a></li>
+        <li><a href="#router">Router</a></li>
+        <li><a href="#firewall">Firewall</a></li>
+        <li><a href="#psu">PSU</a></li>
+        <li><a href="#server">Server</a></li>
+        <li><a href="#client">Client</a></li>
+        <li><a href="#cable-tester">Cable Tester</a></li>
+        <li><a href="#tone-generator">Tone Generator</a></li>
+        <li><a href="#patch-panel">Patch Panel</a></li>
+      </ul>
+    </details>
+  </details>
+
+  <!-- Phase 2 -->
+  <details class="nav-group">
+    <summary>Phase 2: Network Communication Basics - Coming Soon!</summary>
+    <!-- <ul class="nav-list">
+      <li><a href="#phase-2">Phase Overview</a></li>
+      <li><a href="#osi-model">2.1 OSI Model</a></li>
+      <li><a href="#tcp-ip">2.2 TCP/IP</a></li>
+    </ul> -->
+  </details>
+
+  <!-- Phase 3 -->
+  <details class="nav-group">
+    <summary>Phase 3: IP Addressing</summary>
+    <!-- <ul class="nav-list">
+      <li><a href="#phase-3">Phase Overview</a></li>
+      <li><a href="#ipv4">3.1 IPv4 Basics</a></li>
+      <li><a href="#subnetting">3.2 Subnetting</a></li>
+    </ul> -->
+  </details>
+</aside>
+
+
+    <main class="lesson-main">
+      <section id="course-intro" class="lesson-panel lesson-hero">
+        <h1>Computer Networking Crash Course</h1>
+        <p>
+          This crash course will cover the basics of how computers communicate with each other over a
+          network. We will explore the fundamental concepts of networking, including protocols,
+          IP addresses, and data transmission. By the end of this course, you will have a solid
+          understanding of how networks work and how to troubleshoot common networking issues.
+          Let’s get started!
+        </p>
+      </section>
+
+      <section id="phase-1" class="lesson-panel phase-header">
+        <h2>Phase 1: Introduction to Networking</h2>
+        <p>This phase will introduce us to network concepts and terminology.</p>
+      </section>
+
+      <section id="hardware-terminology" class="lesson-panel lesson-section">
+        <h3>1.1 Hardware Terminology</h3>
+
+        <article id="cable" class="lesson-card">
+          <h4>Cable</h4>
+          <p>
+            A physical medium used to connect devices in a network. There are several versions of
+            networking cables, but the most common and simplest are composed of a twisted band of
+            copper wires surrounded by a protective outer layer.
+          </p>
+          <div class="image-wrap">
+            <img src="assets/copper wire.webp" alt="Copper networking cable with protective jacket peeled back" />
+          </div>
+        </article>
+
+        <article id="connectors" class="lesson-card">
+          <h4>Connectors</h4>
+          <p>
+            The ends of the cables that allow them to be plugged into devices. Common connectors
+            include RJ45 for Ethernet cables and USB for various peripherals.
+          </p>
+          <div class="image-wrap">
+            <img src="assets/cable connectors.jpg" alt="Collection of common cable connector types" />
+          </div>
+        </article>
+
+        <article id="rack" class="lesson-card">
+          <h4>Rack</h4>
+          <p>
+            A framework used to house and organize networking equipment such as servers, switches,
+            and routers. Racks help keep equipment organized and provide proper ventilation.
+          </p>
+          <div class="image-wrap">
+            <img src="assets/network rack.webp" alt="Network equipment rack frame" />
+          </div>
+        </article>
+
+        <article id="switch" class="lesson-card">
+          <h4>Switch</h4>
+          <p>
+            A networking device that connects devices within a local area network (LAN) and uses
+            MAC addresses to forward data to the correct destination.
+          </p>
+          <div class="image-wrap">
+            <img src="assets/network switch.jpg" alt="Network switch with multiple Ethernet ports" />
+          </div>
+        </article>
+
+        <article id="router" class="lesson-card">
+          <h4>Router</h4>
+          <p>
+            A networking device that connects different networks together and routes data between
+            them. Routers use IP addresses to determine the best path for data to travel.
+          </p>
+          <div class="image-wrap">
+            <img src="assets/network router.jpg" alt="Wireless router and network devices stacked together" />
+          </div>
+        </article>
+
+        <article id="firewall" class="lesson-card">
+          <h4>Firewall</h4>
+          <p>
+            A security device that monitors and controls incoming and outgoing network traffic based
+            on predetermined security rules. Firewalls can be hardware-based or software-based.
+          </p>
+          <div class="image-wrap">
+            <img src="assets/dell firewall.webp" alt="Dell firewall appliance" />
+          </div>
+        </article>
+
+        <article id="psu" class="lesson-card">
+          <h4>PSU (Power Supply Unit)</h4>
+          <p>
+            A component that provides power to networking equipment. It converts electrical power
+            from an outlet into a usable form for the devices.
+          </p>
+          <div class="image-wrap">
+            <img src="assets/rack PSU.jpg" alt="Rack-mounted power distribution or power supply unit" />
+          </div>
+        </article>
+
+        <article id="server" class="lesson-card">
+          <h4>Server</h4>
+          <p>
+            A computer or device that provides services, data, or resources to other computers over
+            a network. Servers can host websites, manage email, store files, and more.
+          </p>
+          <div class="image-wrap">
+            <img src="assets/Dell Server.png" alt="Rack server chassis front view" />
+          </div>
+        </article>
+
+        <article id="client" class="lesson-card">
+          <h4>Client</h4>
+          <p>
+            A computer or device that accesses services, data, or resources from a server over a
+            network. Clients can be desktops, laptops, smartphones, or any device that connects to a
+            network.
+          </p>
+        </article>
+
+        <article id="cable-tester" class="lesson-card">
+          <h4>Cable Tester</h4>
+          <p>
+            A device used to test the integrity and functionality of network cables. It can check
+            for continuity, identify wiring faults, and verify proper cable connections.
+          </p>
+          <div class="image-wrap">
+            <img src="assets/Cable tester.webp" alt="Handheld network cable tester tool" />
+          </div>
+        </article>
+
+        <article id="tone-generator" class="lesson-card">
+          <h4>Tone Generator</h4>
+          <p>
+            A device used to trace and identify cables in a network. It sends a tone through the
+            cable, allowing technicians to locate and identify specific cables in a bundle or patch
+            panel.
+          </p>
+          <div class="image-wrap">
+            <img src="assets/tone generator tool.webp" alt="Tone generator and probe used for cable tracing" />
+          </div>
+        </article>
+
+        <article id="patch-panel" class="lesson-card">
+          <h4>Patch Panel</h4>
+          <p>
+            A device that provides a central point for connecting and managing network cables. It
+            allows for easy organization and routing of cables within a network infrastructure.
+          </p>
+          <div class="image-wrap">
+            <img src="assets/patch panel.webp" alt="Rack-mounted patch panel with Ethernet ports" />
+          </div>
+        </article>
+      </section>
+
+      <nav class="lesson-nav" aria-label="Lesson navigation">
+        <a class="prev" href="#">← Previous</a>
+        <a class="next" href="#">Next →</a>
+      </nav>
+    </main>
+  </div>
+</body>
+</html>
