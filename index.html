@@ -30,7 +30,7 @@
   <details class="nav-group" open>
     <summary>Phase 1: Introduction to Networking</summary>
 
-    <details class="nav-subgroup" open>
+    <details class="nav-subgroup">
       <summary>1.1 Hardware Terminology</summary>
       <ul class="nav-list nested">
         <li><a href="#cable">Cable</a></li>
@@ -47,30 +47,38 @@
         <li><a href="#patch-panel">Patch Panel</a></li>
       </ul>
     </details>
+
+    <details class="nav-subgroup">
+      <summary>1.2 Network Types (LAN, WAN, WLAN, PAN)</summary>
+    </details>
+
+    <details class="nav-subgroup">
+      <summary>1.3 How Data Moves Through a Network</summary>
+    </details>
+
+    <details class="nav-subgroup">
+      <summary>1.4 Device Identity Basics (IP, MAC, Hostname, Ports)</summary>
+    </details>
+
+    <details class="nav-subgroup">
+      <summary>1.5 Common Network Setups (home / office / rack)</summary>
+    </details>
+
+    <details class="nav-subgroup">
+      <summary>1.6 Basic Safety and Best Practices</summary>
+    </details>
+
+    <details class="nav-subgroup">
+      <summary>1.7 Beginner Troubleshooting Flow</summary>
+    </details>
+
+    <details class="nav-subgroup">
+      <summary>1.8 Phase 1 Wrap-Up + What’s Next</summary>
+    </details>
+
   </details>
 
-  <!-- Phase 2 -->
-  <details class="nav-group">
-    <summary>Phase 2: Network Communication Basics - Coming Soon!</summary>
-    <!-- <ul class="nav-list">
-      <li><a href="#phase-2">Phase Overview</a></li>
-      <li><a href="#osi-model">2.1 OSI Model</a></li>
-      <li><a href="#tcp-ip">2.2 TCP/IP</a></li>
-    </ul> -->
-  </details>
-
-  <!-- Phase 3 -->
-  <details class="nav-group">
-    <summary>Phase 3: IP Addressing</summary>
-    <!-- <ul class="nav-list">
-      <li><a href="#phase-3">Phase Overview</a></li>
-      <li><a href="#ipv4">3.1 IPv4 Basics</a></li>
-      <li><a href="#subnetting">3.2 Subnetting</a></li>
-    </ul> -->
-  </details>
 </aside>
-
-
     <main class="lesson-main">
       <section id="course-intro" class="lesson-panel lesson-hero">
         <h1>Computer Networking Crash Course</h1>
@@ -200,6 +208,17 @@
           </div>
         </article>
 
+         <article id="port" class="lesson-card">
+          <h4>Port</h4>
+          <p>
+            A physical or logical connection point on a network device that allows it to connect to
+            other devices. Ports can be physical (like Ethernet ports) or logical (like TCP/UDP ports).
+          </p>
+          <div class="image-wrap">
+            <img src="assets/network port.jpg" alt="Network port on a router or switch" />
+          </div>
+        </article>
+
         <article id="tone-generator" class="lesson-card">
           <h4>Tone Generator</h4>
           <p>
@@ -222,12 +241,25 @@
             <img src="assets/patch panel.webp" alt="Rack-mounted patch panel with Ethernet ports" />
           </div>
         </article>
+
+         <article id="wireless-access-point" class="lesson-card">
+          <h4>Wireless Access Point</h4>
+          <p>
+            A device that allows wireless devices to connect to a wired network using Wi-Fi or other
+            wireless standards. It acts as a central hub for wireless communication within a network.
+          </p>
+          <div class="image-wrap">
+            <img src="assets/wireless access point.png" alt="Wireless access point device" />
+          </div>
+        </article>
       </section>
 
-      <nav class="lesson-nav" aria-label="Lesson navigation">
+      <!-- Commenting out nav for now since this is a single page course, but it can be added back in when we have multiple pages for each lesson -->
+       
+      <!-- <nav class="lesson-nav" aria-label="Lesson navigation">
         <a class="prev" href="#">← Previous</a>
         <a class="next" href="#">Next →</a>
-      </nav>
+      </nav> -->
     </main>
   </div>
 </body>
