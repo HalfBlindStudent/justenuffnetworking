@@ -72,3 +72,5 @@ venv/
 tmp/
 temp/
 *.tmp
+layout blocks.txt
+
